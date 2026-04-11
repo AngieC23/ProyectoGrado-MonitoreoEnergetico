@@ -1,5 +1,5 @@
 # ProyectoGrado-MonitoreoEnergetico -  Sistema de Monitoreo y Control Energético
-Proyecto de Grado: Sistema de monitoreo y control energético para el bloque D, Unida Central del Valle del Cauca con aplicación móvil.
+Proyecto de Grado: Sistema de monitoreo y control energético para el bloque D, Unidad Central del Valle del Cauca con aplicación móvil.
 
 ## Descripción del Proyecto
 Este repositorio contiene el código y la documentación para el proyecto de grado enfocado en el desarrollo de un sistema de monitoreo y control energético para bloques universitarios en Colombia, con una aplicación móvil para visualización y gestión de datos en tiempo real.
